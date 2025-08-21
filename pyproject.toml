@@ -1,0 +1,12 @@
+[project]
+name = "uv-repro"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+metta = [
+  'metta-common @ git+https://github.com/metta-ai/metta.git@main#subdirectory=common',
+]
